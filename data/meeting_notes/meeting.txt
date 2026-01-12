@@ -1,0 +1,2 @@
+Stakeholders want quicker understanding of BRDs.
+Manual requirement analysis causes delays.

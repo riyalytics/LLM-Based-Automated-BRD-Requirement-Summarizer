@@ -1,0 +1,4 @@
+user_story,acceptance_criteria,priority,complexity,confidence_score,source
+"As a user, I want The system must allow users to upload BRD documents. so that business goals are achieved.","['Given the system is available', 'When the user performs the action', 'Then the expected outcome occurs']",Must Have,Medium,85,BRD and meeting notes
+"As a user, I want The system should generate structured requirements. so that business goals are achieved.","['Given the system is available', 'When the user performs the action', 'Then the expected outcome occurs']",Must Have,Medium,85,BRD and meeting notes
+"As a user, I want Outputs must be exportable in CSV format. so that business goals are achieved.","['Given the system is available', 'When the user performs the action', 'Then the expected outcome occurs']",Must Have,Medium,85,BRD and meeting notes

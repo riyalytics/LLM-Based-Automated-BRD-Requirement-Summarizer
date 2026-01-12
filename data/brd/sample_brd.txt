@@ -1,0 +1,3 @@
+The system must allow users to upload BRD documents.
+The system should generate structured requirements.
+Outputs must be exportable in CSV format.

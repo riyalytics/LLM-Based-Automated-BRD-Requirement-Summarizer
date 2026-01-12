@@ -1,0 +1,38 @@
+[
+    {
+        "user_story": "As a user, I want The system must allow users to upload BRD documents. so that business goals are achieved.",
+        "acceptance_criteria": [
+            "Given the system is available",
+            "When the user performs the action",
+            "Then the expected outcome occurs"
+        ],
+        "priority": "Must Have",
+        "complexity": "Medium",
+        "confidence_score": 85,
+        "source": "BRD and meeting notes"
+    },
+    {
+        "user_story": "As a user, I want The system should generate structured requirements. so that business goals are achieved.",
+        "acceptance_criteria": [
+            "Given the system is available",
+            "When the user performs the action",
+            "Then the expected outcome occurs"
+        ],
+        "priority": "Must Have",
+        "complexity": "Medium",
+        "confidence_score": 85,
+        "source": "BRD and meeting notes"
+    },
+    {
+        "user_story": "As a user, I want Outputs must be exportable in CSV format. so that business goals are achieved.",
+        "acceptance_criteria": [
+            "Given the system is available",
+            "When the user performs the action",
+            "Then the expected outcome occurs"
+        ],
+        "priority": "Must Have",
+        "complexity": "Medium",
+        "confidence_score": 85,
+        "source": "BRD and meeting notes"
+    }
+]
