@@ -36,31 +36,15 @@ Business Analysts often spend a large amount of time converting these documents 
 ---
 
 ## Project Architecture
-LLM-Based-Automated-BRD-Requirement-Summarizer
-│
-├── app.py # Main execution script
-├── requirements.txt # Python dependencies
-├── README.md # Project documentation
-│
-├── src # Core application logic
-│ ├── document_loader.py
-│ ├── requirement_extractor.py
-│ ├── user_story_generator.py
-│ ├── validator.py
-│ └── exporter.py
-│
-├── data # Input documents
-│ ├── brd
-│ │ └── sample_brd.txt
-│ └── meeting_notes
-│ └── meeting.txt
-│
-├── output # Generated outputs
-│ ├── json
-│ ├── csv
-│ └── summary
-│
-└── venv # Virtual environment (not tracked)
+
+| Component | Responsibility |
+|-----------|----------------|
+| `app.py` | Orchestrates the end-to-end workflow |
+| `document_loader.py` | Reads and parses input documents |
+| `requirement_extractor.py` | Extracts functional requirements |
+| `user_story_generator.py` | Converts requirements into user stories |
+| `validator.py` | Adds confidence scores and source traceability |
+| `exporter.py` | Exports outputs to JSON and CSV |
 
 ---
 
@@ -129,10 +113,9 @@ python app.py
 
 ### Step 5: View the Output
 After execution, check the output folder:
-output/
-├── json
-├── csv
-└── summary
+output/json
+output/csv
+output/summary
 
 ### Use Cases:
 Business Analysts automating requirement analysis
