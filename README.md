@@ -129,6 +129,6 @@ Generate Jira-ready payloads
 Add Streamlit UI for document upload and visualization
 Improve validation and confidence scoring
 
-### Author:
-Riya
+## Author
+**Riya Rastogi**  
 GitHub: https://github.com/riyalytics
